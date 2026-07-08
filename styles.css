@@ -1,0 +1,57 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: #b9e2cc;
+}
+
+/* Profile */
+.profile-table {
+    margin-bottom: 20px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; /* ทำรูปวงกลม */
+    margin-right: 20px; /* Challenge: ทำให้รูปห่างจาก text */
+}
+
+.profile-text {
+    padding-left: 20px;
+}
+
+/* Skills Table */
+.skills-table {
+    border-collapse: collapse;
+    width: 50%;
+}
+
+.skills-table th, .skills-table td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Experience Table */
+.exp-table {
+    border-collapse: collapse;
+    width: 50%;
+}
+
+.exp-table th, .exp-table td {
+    border: 1px solid black;
+    padding: 10px;
+}
+
+/* Button */
+button {
+    padding: 10px 20px;
+    background-color: #ff6600;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
